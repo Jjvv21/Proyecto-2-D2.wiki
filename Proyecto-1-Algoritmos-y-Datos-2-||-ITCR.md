@@ -1,1 +1,1 @@
-###  Sobre este proyecto se trabajará en dos componentes o dos partes las cuales consisten en dos juegos, el primero es un tablero que se asemeja a un futbolín sobre el cual se aplicaran diferentes tipos de algoritmos para darle la funcionalidad deseada, para el segundo tenemos un juego de tipo lógico, se trata de un puzzle, para este la imagen que se desee cargar será fragmentada para posteriormente ser reconstruida. 
+*
