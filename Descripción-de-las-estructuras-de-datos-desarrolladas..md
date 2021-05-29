@@ -1,1 +1,3 @@
-*
+## Pathfinding: Es el trazado, mediante una aplicación informática, de la ruta más corta entre dos puntos. Este campo de investigación se basa en gran medida en el algoritmo de Dijkstra para encontrar el camino más corto en un gráfico ponderado.
+
+## BackTracking: Es una técnica algorítmica para resolver problemas de forma recursiva al tratar de construir una solución de forma incremental, una pieza a la vez, eliminando aquellas soluciones que no satisfacen las restricciones del problema en cualquier momento (por tiempo, aquí, se hace referencia a la tiempo transcurrido hasta alcanzar cualquier nivel del árbol de búsqueda).
