@@ -1,0 +1,1 @@
+![](https://cdn.discordapp.com/attachments/647337446505316392/848062012536782848/Diagrama_1.png)
