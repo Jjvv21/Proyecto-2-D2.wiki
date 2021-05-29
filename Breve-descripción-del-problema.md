@@ -1,1 +1,1 @@
-*
+En este proyecto se nos da el caso de dos aplicaciones o juegos para los cuales se deben de implementar algoritmos genéticos para el analisis de aspectos como la distancia en un grafo o el movimiento restringido entre cuadros de una imagen desfragmentada, por lo tanto la implementacion de algoritmos como pathfinding o backtracking es puntual para la resolución de este proyecto. 
